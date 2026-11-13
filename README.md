@@ -1,129 +1,129 @@
 <div align="center">
 
-<a href="https://fcoliveira-utfpr.github.io/climate_paraguay/"><img src="assets/banner.svg" alt="ClimaTec PY — Clasificaciones climáticas del Paraguay" width="100%"></a>
+<a href="https://fcoliveira-utfpr.github.io/climate_paraguay/"><img src="assets/banner.svg" alt="ClimaTec PY — Climate classifications of Paraguay" width="100%"></a>
 
 # 🇵🇾 ClimaTec PY
 
-### El clima del Paraguay, píxel a píxel y distrito por distrito
+### Paraguay's climate, pixel by pixel and district by district
 
-<a href="https://fcoliveira-utfpr.github.io/climate_paraguay/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20ABRIR%20EL%20SITIO-D52B1E?style=for-the-badge" alt="Abrir el sitio"></a>
+<a href="https://fcoliveira-utfpr.github.io/climate_paraguay/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20OPEN%20THE%20SITE-D52B1E?style=for-the-badge" alt="Open the site"></a>
 <a href="https://fcoliveira-utfpr.github.io/climate_paraguay/?secao=atlas"><img src="https://img.shields.io/badge/%F0%9F%93%9A%20ATLAS-FFFFFF?style=for-the-badge" alt="Atlas"></a>
-<a href="https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=koppen"><img src="https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F%20MAPAS-0038A8?style=for-the-badge" alt="Mapas"></a>
+<a href="https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=koppen"><img src="https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F%20MAPS-0038A8?style=for-the-badge" alt="Maps"></a>
 
-![Visitas](https://komarev.com/ghpvc/?username=fcoliveira-utfpr&repo=climate_paraguay&label=Visitas&color=D52B1E&style=flat)
+![Visits](https://komarev.com/ghpvc/?username=fcoliveira-utfpr&repo=climate_paraguay&label=Visits&color=D52B1E&style=flat)
 [![agrometeorologiapy](https://img.shields.io/badge/agrometeorologiapy-%E2%89%A5%200.3.0-0038A8.svg)](https://github.com/fcoliveira-utfpr/agrometeorologiapy)
-[![Datos: CHELSA V2.1](https://img.shields.io/badge/datos-CHELSA%20V2.1-D52B1E.svg)](https://chelsa-climate.org/)
-[![Período](https://img.shields.io/badge/normal-1991%E2%80%932020-0038A8.svg)](#-metodología)
-[![Idiomas](https://img.shields.io/badge/idiomas-ES%20%C2%B7%20PT%20%C2%B7%20EN-D52B1E.svg)](#-idiomas)
+[![Data: CHELSA V2.1](https://img.shields.io/badge/data-CHELSA%20V2.1-D52B1E.svg)](https://chelsa-climate.org/)
+[![Period](https://img.shields.io/badge/normal-1991%E2%80%932020-0038A8.svg)](#-methodology)
+[![Languages](https://img.shields.io/badge/languages-ES%20%C2%B7%20PT%20%C2%B7%20EN-D52B1E.svg)](#-languages)
 
 | 🌧️ **Köppen-Geiger** | 💧 **Thornthwaite** | 🌳 **Holdridge** |
 |:---:|:---:|:---:|
-| 6 clases | 5 clases de humedad | 2 zonas de vida |
-| [Abrir mapa →](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=koppen) | [Abrir mapa →](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=thornthwaite) | [Abrir mapa →](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=holdridge) |
+| 6 classes | 5 moisture classes | 2 life zones |
+| [Open map →](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=koppen) | [Open map →](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=thornthwaite) | [Open map →](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=holdridge) |
 
 </div>
 
-Clasificaciones climáticas de **Köppen-Geiger**, **Thornthwaite** y **zonas de vida de Holdridge** para todo el
-Paraguay, calculadas en cada píxel de ~1 km a partir de las normales climatológicas **1991–2020** de
-**CHELSA V2.1**, con la biblioteca [`agrometeorologiapy`](https://github.com/fcoliveira-utfpr/agrometeorologiapy),
-y resumidas por **distrito** (218) y **departamento** (17 + Asunción). Es la versión paraguaya de
+Climate classifications of **Köppen-Geiger**, **Thornthwaite** and **Holdridge life zones** for all of
+Paraguay, computed at each ~1 km pixel from the **1991–2020** climatological normals of
+**CHELSA V2.1**, using the [`agrometeorologiapy`](https://github.com/fcoliveira-utfpr/agrometeorologiapy) library,
+and summarized by **district** (218) and **department** (17 + Asunción). This is the Paraguayan version of
 [ClimaTec Data — climas_brasil](https://fcoliveira-utfpr.github.io/climas_brasil/).
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 📑 Contenido
+## 📑 Contents
 
-- [Qué ofrece el sitio](#️-qué-ofrece-el-sitio)
-- [Resultados principales](#-resultados-principales)
-- [Estructura de los archivos](#-estructura-de-los-archivos)
-- [Formato de los datos](#-formato-de-los-datos)
-- [Metodología](#-metodología)
-- [Idiomas](#-idiomas)
-- [Uso local](#-uso-local)
-- [Bibliotecas utilizadas](#-bibliotecas-utilizadas)
-- [Fuentes de datos y referencias](#-fuentes-de-datos-y-referencias)
-- [Autoría](#-autoría)
-
-<p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
-
-## 🗺️ Qué ofrece el sitio
-
-| Página | Contenido |
-|---|---|
-| [Inicio](https://fcoliveira-utfpr.github.io/climate_paraguay/) | Presentación, pestañas **Mapas** y **Atlas** |
-| [Köppen-Geiger](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=koppen) | Mapa interactivo de la clasificación de Köppen-Geiger |
-| [Thornthwaite](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=thornthwaite) | Humedad, variación estacional, eficiencia térmica y concentración estival |
-| [Holdridge](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=holdridge) | Zonas de vida de Holdridge |
-
-En cada mapa:
-
-- clasificación **píxel a píxel** (~1 km) con los límites de distritos y departamentos encima;
-- filtros por **departamento** y **distrito**, y control de **opacidad**;
-- al hacer clic en un distrito: **clase mayoritaria** (% del área), **índices climáticos**, **climograma mensual**
-  (precipitación, ETP y temperatura media) y descarga en **CSV**;
-- **todos los climas del distrito** con el % del área de cada uno (barra y lista; también al pasar el mouse),
-  porque muchos distritos tienen más de un clima;
-- **clima en el punto clicado**, leído en la capa de ~1 km (en Thornthwaite, el tipo climático completo del punto);
-- enlace directo a un distrito y a un punto: `mapa.html?sistema=koppen&distrito=PRY.5.3_1&ponto=-22.3,-60.9`
-  (código GADM del distrito; latitud, longitud).
-
-El **Atlas** reúne 16 mapas nacionales (clasificaciones y variables climatológicas), en los tres idiomas.
+- [What the site offers](#️-what-the-site-offers)
+- [Main results](#-main-results)
+- [File structure](#-file-structure)
+- [Data format](#-data-format)
+- [Methodology](#-methodology)
+- [Languages](#-languages)
+- [Local use](#-local-use)
+- [Libraries used](#-libraries-used)
+- [Data sources and references](#-data-sources-and-references)
+- [Authorship](#-authorship)
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 📊 Resultados principales
+## 🗺️ What the site offers
 
-Porcentaje del área del país:
-
-| Clasificación | Resultado |
+| Page | Content |
 |---|---|
-| 🌧️ **Köppen-Geiger** | Aw 42,7% · Cfa 33,3% · BSh 12,2% · Am 8,3% · Cwa 2,2% · Af 1,3% |
-| 💧 **Thornthwaite** (humedad, CAD = 100 mm) | D 40,9% · C1 33,1% · C2 20,0% · B1 5,7% · B2 0,4% |
-| 🌳 **Holdridge** (ETP de Holdridge) | Bosque húmedo subtropical 54,4% · Bosque seco subtropical 45,6% |
+| [Home](https://fcoliveira-utfpr.github.io/climate_paraguay/) | Introduction, **Maps** and **Atlas** tabs |
+| [Köppen-Geiger](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=koppen) | Interactive map of the Köppen-Geiger classification |
+| [Thornthwaite](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=thornthwaite) | Moisture, seasonal variation, thermal efficiency and summer concentration |
+| [Holdridge](https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=holdridge) | Holdridge life zones |
 
-El patrón sigue el gradiente oeste–este de la lluvia (≈ 700 mm/año en el Chaco central y ≈ 1.800 mm/año en el
-este): clima semiárido (BSh, D) y bosque seco en el Chaco occidental; límite Aw/Cfa cerca de 24,5°S, donde el
-mes más frío baja de 18 °C; clima húmedo (Cfa, C2, B1) en la Región Oriental.
+On each map:
 
-| Ciudad | Köppen | Thornthwaite | Holdridge |
+- **pixel-by-pixel** classification (~1 km) with district and department boundaries overlaid;
+- filters by **department** and **district**, and an **opacity** control;
+- when clicking a district: **majority class** (% of area), **climate indices**, **monthly climograph**
+  (precipitation, PET and mean temperature) and **CSV** download;
+- **all climates in the district** with the % of area of each (bar and list; also on mouse hover),
+  since many districts have more than one climate;
+- **climate at the clicked point**, read from the ~1 km layer (for Thornthwaite, the full climate type of the point);
+- direct link to a district and to a point: `mapa.html?sistema=koppen&distrito=PRY.5.3_1&ponto=-22.3,-60.9`
+  (district GADM code; latitude, longitude).
+
+The **Atlas** brings together 16 national maps (classifications and climatological variables), in all three languages.
+
+<p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
+
+## 📊 Main results
+
+Percentage of the country's area:
+
+| Classification | Result |
+|---|---|
+| 🌧️ **Köppen-Geiger** | Aw 42.7% · Cfa 33.3% · BSh 12.2% · Am 8.3% · Cwa 2.2% · Af 1.3% |
+| 💧 **Thornthwaite** (moisture, AWC = 100 mm) | D 40.9% · C1 33.1% · C2 20.0% · B1 5.7% · B2 0.4% |
+| 🌳 **Holdridge** (Holdridge PET) | Subtropical moist forest 54.4% · Subtropical dry forest 45.6% |
+
+The pattern follows the west–east rainfall gradient (≈ 700 mm/year in the central Chaco and ≈ 1,800 mm/year in the
+east): semiarid climate (BSh, D) and dry forest in the western Chaco; Aw/Cfa boundary near 24.5°S, where the
+coldest month drops below 18 °C; humid climate (Cfa, C2, B1) in the Eastern Region.
+
+| City | Köppen | Thornthwaite | Holdridge |
 |---|---|---|---|
-| Mariscal Estigarribia | BSh | DdA′a′ | Bosque seco subtropical |
-| Filadelfia | Aw | DdA′a′ | Bosque seco subtropical |
-| Concepción | Aw | C1dA′a′ | Bosque húmedo subtropical |
-| Asunción | Cfa | C1dA′a′ | Bosque húmedo subtropical |
-| Pedro Juan Caballero | Cfa | C2rA′a′ | Bosque húmedo subtropical |
-| Encarnación | Cfa | B1rA′a′ | Bosque húmedo subtropical |
-| Ciudad del Este | Cfa | C2rA′a′ | Bosque húmedo subtropical |
+| Mariscal Estigarribia | BSh | DdA′a′ | Subtropical dry forest |
+| Filadelfia | Aw | DdA′a′ | Subtropical dry forest |
+| Concepción | Aw | C1dA′a′ | Subtropical moist forest |
+| Asunción | Cfa | C1dA′a′ | Subtropical moist forest |
+| Pedro Juan Caballero | Cfa | C2rA′a′ | Subtropical moist forest |
+| Encarnación | Cfa | B1rA′a′ | Subtropical moist forest |
+| Ciudad del Este | Cfa | C2rA′a′ | Subtropical moist forest |
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 📦 Estructura de los archivos
+## 📦 File structure
 
 ```
 climate_paraguay/
 │
-├── 🌐 Páginas
-│   ├── index.html                    # inicio, pestañas Mapas (iframes) y Atlas (galería)
-│   └── mapa.html                     # mapa interactivo: ?sistema=koppen|thornthwaite|holdridge
-│                                     #                   &lang=es|pt|en  &distrito=<GID_2>
+├── 🌐 Pages
+│   ├── index.html                    # home, Maps (iframes) and Atlas (gallery) tabs
+│   └── mapa.html                     # interactive map: ?sistema=koppen|thornthwaite|holdridge
+│                                     #                  &lang=es|pt|en  &distrito=<GID_2>
 │
 ├── ⚙️ assets/
-│   ├── i18n.js                       # textos de la interfaz en español, portugués e inglés
-│   ├── comum.js                      # menú, navegación y formato de números
-│   ├── banner.svg                    # banner del README (franjas roja, blanca y azul)
-│   └── divisor.svg                   # franja roja, blanca y azul entre secciones
+│   ├── i18n.js                       # interface texts in Spanish, Portuguese and English
+│   ├── comum.js                      # menu, navigation and number formatting
+│   ├── banner.svg                    # README banner (red, white and blue stripes)
+│   └── divisor.svg                   # red, white and blue stripe between sections
 │
-├── 📊 dados/                         # datos que alimentan los mapas
-│   ├── distritos.geojson             # 218 distritos (GADM 4.1, geometría simplificada ~300 m)
-│   ├── departamentos.geojson         # 17 departamentos + Asunción (solo dibujo)
-│   ├── distritos_koppen.csv          # clase mayoritaria + variables de Köppen por distrito
-│   ├── distritos_thornthwaite.csv    # tipo climático + índices del balance hídrico por distrito
-│   ├── distritos_holdridge.csv       # zona de vida + biotemperatura y razón ETP/P por distrito
-│   ├── mensal_distritos.json         # normal mensual 1991-2020 por distrito (tas, pr, pet)
-│   ├── composicao_distritos.json     # % del área de cada clima en cada distrito, por capa
-│   ├── legendas.json                 # código → color y nombre de la clase (es/pt/en)
-│   ├── camadas.json                  # ruta y límites geográficos de cada capa PNG
-│   └── camadas/                      # clasificación píxel a píxel (PNG transparente, Web Mercator)
+├── 📊 dados/                         # data that feeds the maps
+│   ├── distritos.geojson             # 218 districts (GADM 4.1, simplified geometry ~300 m)
+│   ├── departamentos.geojson         # 17 departments + Asunción (drawing only)
+│   ├── distritos_koppen.csv          # majority class + Köppen variables per district
+│   ├── distritos_thornthwaite.csv    # climate type + water balance indices per district
+│   ├── distritos_holdridge.csv       # life zone + biotemperature and PET/P ratio per district
+│   ├── mensal_distritos.json         # 1991-2020 monthly normal per district (tas, pr, pet)
+│   ├── composicao_distritos.json     # % of area of each climate in each district, per layer
+│   ├── legendas.json                 # code → color and class name (es/pt/en)
+│   ├── camadas.json                  # path and geographic bounds of each PNG layer
+│   └── camadas/                      # pixel-by-pixel classification (transparent PNG, Web Mercator)
 │       ├── koppen.png
 │       ├── th_umidade.png
 │       ├── th_subtipo.png
@@ -132,79 +132,79 @@ climate_paraguay/
 │       └── holdridge.png
 │
 └── 📚 atlas/
-    ├── atlas.json                    # índice de las figuras y leyendas en es/pt/en
-    ├── es/                           # 16 figuras en español
-    ├── pt/                           # 16 figuras en portugués
-    └── en/                           # 16 figuras en inglés
+    ├── atlas.json                    # index of figures and captions in es/pt/en
+    ├── es/                           # 16 figures in Spanish
+    ├── pt/                           # 16 figures in Portuguese
+    └── en/                           # 16 figures in English
         ├── fig_koppen.png            # Köppen-Geiger
-        ├── fig_p_anual.png           # precipitación anual
-        ├── fig_p_mes_seco.png        # precipitación del mes más seco
-        ├── fig_t_anual.png           # temperatura media anual
-        ├── fig_t_mes_frio.png        # temperatura del mes más frío
-        ├── fig_th_umidade.png        # Thornthwaite: clase de humedad
-        ├── fig_th_subtipo.png        # Thornthwaite: variación estacional
-        ├── fig_th_termica.png        # Thornthwaite: eficiencia térmica
-        ├── fig_th_concentracao.png   # Thornthwaite: concentración estival
-        ├── fig_th_im.png             # índice de humedad (Im)
-        ├── fig_th_def.png            # déficit hídrico anual
-        ├── fig_th_exc.png            # exceso hídrico anual
-        ├── fig_pet_anual.png         # ETP anual (Penman-Monteith)
-        ├── fig_holdridge.png         # zonas de vida de Holdridge
-        ├── fig_biotemp.png           # biotemperatura
-        └── fig_razao_etp.png         # razón ETP/P
+        ├── fig_p_anual.png           # annual precipitation
+        ├── fig_p_mes_seco.png        # precipitation of the driest month
+        ├── fig_t_anual.png           # mean annual temperature
+        ├── fig_t_mes_frio.png        # temperature of the coldest month
+        ├── fig_th_umidade.png        # Thornthwaite: moisture class
+        ├── fig_th_subtipo.png        # Thornthwaite: seasonal variation
+        ├── fig_th_termica.png        # Thornthwaite: thermal efficiency
+        ├── fig_th_concentracao.png   # Thornthwaite: summer concentration
+        ├── fig_th_im.png             # moisture index (Im)
+        ├── fig_th_def.png            # annual water deficit
+        ├── fig_th_exc.png            # annual water surplus
+        ├── fig_pet_anual.png         # annual PET (Penman-Monteith)
+        ├── fig_holdridge.png         # Holdridge life zones
+        ├── fig_biotemp.png           # biotemperature
+        └── fig_razao_etp.png         # PET/P ratio
 ```
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 🧾 Formato de los datos
+## 🧾 Data format
 
-Todos los CSV tienen una fila por distrito y comparten las columnas `id` (código GADM `GID_2`), `departamento` y
-`distrito`. `pct_area` es el porcentaje del área del distrito ocupado por la clase mayoritaria. Separador
-decimal: punto.
+All CSV files have one row per district and share the columns `id` (GADM code `GID_2`), `departamento` and
+`distrito`. `pct_area` is the percentage of the district's area covered by the majority class. Decimal
+separator: dot.
 
-| Archivo | Columnas específicas |
+| File | Specific columns |
 |---|---|
-| `distritos_koppen.csv` | `koppen` (ej. `Cfa`), `koppen_id` (1–31), `t_anual`, `t_mes_frio`, `t_mes_quente` (°C), `p_anual`, `p_mes_seco`, `pet_anual` (mm), `composicao` (ej. `Aw 62.8% · BSh 37.2%`) |
-| `distritos_thornthwaite.csv` | `tipo` (ej. `C2rA'a'`), `umidade_id`, `subtipo_id`, `termica_id`, `concentracao_id`, `Im`, `Ih`, `Ia` (%), `ETP_anual`, `DEF_anual`, `EXC_anual` (mm), `composicao_umidade` (ej. `C2 86.0% · C1 14.0%`) |
-| `distritos_holdridge.csv` | `zona_id` (1–38), `biotemperatura` (°C), `P_anual`, `ETP_anual` (mm; ETP de Holdridge), `razao_ETP`, `composicao` (código de zona y %) |
+| `distritos_koppen.csv` | `koppen` (e.g. `Cfa`), `koppen_id` (1–31), `t_anual`, `t_mes_frio`, `t_mes_quente` (°C), `p_anual`, `p_mes_seco`, `pet_anual` (mm), `composicao` (e.g. `Aw 62.8% · BSh 37.2%`) |
+| `distritos_thornthwaite.csv` | `tipo` (e.g. `C2rA'a'`), `umidade_id`, `subtipo_id`, `termica_id`, `concentracao_id`, `Im`, `Ih`, `Ia` (%), `ETP_anual`, `DEF_anual`, `EXC_anual` (mm), `composicao_umidade` (e.g. `C2 86.0% · C1 14.0%`) |
+| `distritos_holdridge.csv` | `zona_id` (1–38), `biotemperatura` (°C), `P_anual`, `ETP_anual` (mm; Holdridge PET), `razao_ETP`, `composicao` (zone code and %) |
 
-`composicao_distritos.json` — `{ "<id>": { "<capa>": [[código, %], ...] } }`, capas `koppen`, `th_umidade`,
-`th_subtipo`, `th_termica`, `th_concentracao` y `holdridge`; clases con ≥ 0,5% del área, de mayor a menor.
+`composicao_distritos.json` — `{ "<id>": { "<layer>": [[code, %], ...] } }`, layers `koppen`, `th_umidade`,
+`th_subtipo`, `th_termica`, `th_concentracao` and `holdridge`; classes with ≥ 0.5% of the area, from largest to smallest.
 
-`mensal_distritos.json` — `{ "<id>": { "tas": [12 valores, °C], "pr": [12, mm], "pet": [12, mm] } }`, de enero a
-diciembre.
+`mensal_distritos.json` — `{ "<id>": { "tas": [12 values, °C], "pr": [12, mm], "pet": [12, mm] } }`, from January to
+December.
 
-Los nombres de las columnas están en portugués, igual que en el repositorio
-[climas_brasil](https://github.com/fcoliveira-utfpr/climas_brasil).
+Column names are in Portuguese, the same as in the
+[climas_brasil](https://github.com/fcoliveira-utfpr/climas_brasil) repository.
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 🔬 Metodología
+## 🔬 Methodology
 
-1. **Datos.** CHELSA V2.1 mensual (`tas`, `pr`, `pet`) de 1991 a 2020, recortado al Paraguay con un margen de
-   0,5°. La ETP (Penman-Monteith) no existe en la fuente de mayo/2019 a diciembre/2020: su normal usa 28–29 años.
-2. **Normal 1991–2020.** Media mensual por píxel (~1 km).
-3. **Clasificaciones**, con las funciones vectorizadas de `agrometeorologiapy`:
-   - **Köppen-Geiger** — `classificacao_koppen_grade`: Alvares et al. (2013), con la estacionalidad f/s/w de
+1. **Data.** Monthly CHELSA V2.1 (`tas`, `pr`, `pet`) from 1991 to 2020, clipped to Paraguay with a 0.5°
+   margin. PET (Penman-Monteith) does not exist in the source from May/2019 to December/2020: its normal uses 28–29 years.
+2. **1991–2020 normal.** Monthly mean per pixel (~1 km).
+3. **Classifications**, using the vectorized functions of `agrometeorologiapy`:
+   - **Köppen-Geiger** — `classificacao_koppen_grade`: Alvares et al. (2013), with the f/s/w seasonality of
      Kottek et al. (2006);
-   - **Thornthwaite** — `classificacao_thornthwaite_grade`: Thornthwaite (1948), balance hídrico de Thornthwaite
-     y Mather (1955), CAD = 100 mm, ETP Penman-Monteith de CHELSA, tablas de Aparecido et al. (2016);
-   - **Holdridge** — `classificacao_holdridge_grade`: 38 zonas de Jungkunst et al. (2021), ETP de Holdridge =
-     58,93 × biotemperatura.
-4. **Mapas.** Filtro de moda 3×3 para eliminar píxeles aislados y recorte por el límite del país. Las áreas y
-   las estadísticas por distrito usan la clasificación **sin** filtro.
-5. **Distritos.** Clase mayoritaria por área (píxeles ponderados por cos(latitud)) y medias de las variables.
+   - **Thornthwaite** — `classificacao_thornthwaite_grade`: Thornthwaite (1948), Thornthwaite and Mather (1955)
+     water balance, AWC = 100 mm, CHELSA Penman-Monteith PET, tables from Aparecido et al. (2016);
+   - **Holdridge** — `classificacao_holdridge_grade`: 38 zones from Jungkunst et al. (2021), Holdridge PET =
+     58.93 × biotemperature.
+4. **Maps.** 3×3 mode filter to remove isolated pixels and clipping by the country boundary. Areas and
+   district statistics use the **unfiltered** classification.
+5. **Districts.** Majority class by area (pixels weighted by cos(latitude)) and means of the variables.
 
-> ⚠️ Con la ETP de Penman-Monteith, la eficiencia térmica (A′) y la concentración estival (a′) de Thornthwaite
-> son iguales en todo el Paraguay (lo mismo ocurre en Brasil): la variación está en la clase de humedad y en el
-> subtipo.
+> ⚠️ With Penman-Monteith PET, Thornthwaite's thermal efficiency (A′) and summer concentration (a′)
+> are the same throughout Paraguay (the same happens in Brazil): the variation lies in the moisture class and in the
+> subtype.
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 🌍 Idiomas
+## 🌍 Languages
 
-La interfaz, los nombres de las clases y el Atlas están en **español** (predeterminado), **portugués** e
-**inglés**. El idioma se elige con los botones ES · PT · EN del encabezado o en la dirección:
+The interface, class names and Atlas are available in **Spanish** (default), **Portuguese** and
+**English**. The language is chosen with the ES · PT · EN buttons in the header or in the URL:
 
 - <https://fcoliveira-utfpr.github.io/climate_paraguay/?lang=es>
 - <https://fcoliveira-utfpr.github.io/climate_paraguay/?lang=pt>
@@ -212,17 +212,17 @@ La interfaz, los nombres de las clases y el Atlas están en **español** (predet
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 💻 Uso local
+## 💻 Local use
 
-Las páginas leen los datos con `fetch`, por lo que necesitan un servidor (no funcionan con `file://`):
+The pages read the data with `fetch`, so they require a server (they do not work with `file://`):
 
 ```bash
 git clone https://github.com/fcoliveira-utfpr/climate_paraguay.git
 cd climate_paraguay
-python3 -m http.server 8000      # abrir http://localhost:8000
+python3 -m http.server 8000      # open http://localhost:8000
 ```
 
-Los datos también pueden leerse directamente desde Python:
+The data can also be read directly from Python:
 
 ```python
 import pandas as pd
@@ -234,41 +234,41 @@ print(koppen["koppen"].value_counts())
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 🧰 Bibliotecas utilizadas
+## 🧰 Libraries used
 
-**Cálculo agrometeorológico**
+**Agrometeorological computation**
 
-- [**agrometeorologiapy**](https://github.com/fcoliveira-utfpr/agrometeorologiapy) (≥ 0.3.0) — balance hídrico
-  climatológico y clasificaciones de Köppen-Geiger, Thornthwaite y Holdridge en grilla.
+- [**agrometeorologiapy**](https://github.com/fcoliveira-utfpr/agrometeorologiapy) (≥ 0.3.0) — climatological water
+  balance and gridded Köppen-Geiger, Thornthwaite and Holdridge classifications.
 
-**Procesamiento de los datos (Python)**
+**Data processing (Python)**
 
-- [rasterio](https://rasterio.readthedocs.io/) — lectura parcial de los GeoTIFF de CHELSA, reproyección y rasterización
-- [NumPy](https://numpy.org/) · [SciPy](https://scipy.org/) (filtro de moda) · [pandas](https://pandas.pydata.org/)
-- [GeoPandas](https://geopandas.org/) · [pyproj](https://pyproj4.github.io/pyproj/) — límites y proyecciones
-- [Matplotlib](https://matplotlib.org/) — figuras del Atlas
-- [Pillow](https://python-pillow.org/) — capas PNG
-- [requests](https://requests.readthedocs.io/) · [tqdm](https://tqdm.github.io/) — descarga y progreso
+- [rasterio](https://rasterio.readthedocs.io/) — partial reading of CHELSA GeoTIFFs, reprojection and rasterization
+- [NumPy](https://numpy.org/) · [SciPy](https://scipy.org/) (mode filter) · [pandas](https://pandas.pydata.org/)
+- [GeoPandas](https://geopandas.org/) · [pyproj](https://pyproj4.github.io/pyproj/) — boundaries and projections
+- [Matplotlib](https://matplotlib.org/) — Atlas figures
+- [Pillow](https://python-pillow.org/) — PNG layers
+- [requests](https://requests.readthedocs.io/) · [tqdm](https://tqdm.github.io/) — download and progress
 
-**Sitio web**
+**Website**
 
-- [Leaflet](https://leafletjs.com/) — mapa interactivo
-- [Chart.js](https://www.chartjs.org/) — climogramas
-- [PapaParse](https://www.papaparse.com/) — lectura y exportación de CSV
-- [Tailwind CSS](https://tailwindcss.com/) · [Lucide](https://lucide.dev/) — estilo e íconos
-- Mapa base: Esri World Light Gray Canvas
+- [Leaflet](https://leafletjs.com/) — interactive map
+- [Chart.js](https://www.chartjs.org/) — climographs
+- [PapaParse](https://www.papaparse.com/) — CSV reading and export
+- [Tailwind CSS](https://tailwindcss.com/) · [Lucide](https://lucide.dev/) — styling and icons
+- Basemap: Esri World Light Gray Canvas
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 📚 Fuentes de datos y referencias
+## 📚 Data sources and references
 
-**Datos**
+**Data**
 
 - **CHELSA V2.1** — Karger, D. N. et al. (2017). Climatologies at high resolution for the earth's land surface
   areas. *Scientific Data*, 4, 170122. <https://chelsa-climate.org/>
-- **GADM 4.1** — límites administrativos del Paraguay. <https://gadm.org/>
+- **GADM 4.1** — administrative boundaries of Paraguay. <https://gadm.org/>
 
-**Métodos**
+**Methods**
 
 - Alvares, C. A. et al. (2013). Köppen's climate classification map for Brazil. *Meteorologische Zeitschrift*, 22(6), 711–728.
 - Aparecido, L. E. O. et al. (2016). Köppen, Thornthwaite and Camargo climate classifications for climatic zoning in the State of Paraná, Brazil. *Ciência e Agrotecnologia*, 40(4), 405–417.
@@ -280,14 +280,14 @@ print(koppen["koppen"].value_counts())
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
-## 👤 Autoría
+## 👤 Authorship
 
-**Fabrício Correia de Oliveira** — Universidade Tecnológica Federal do Paraná (UTFPR), Campus Santa Helena ·
+**Fabrício Correia de Oliveira** — Federal University of Technology – Paraná (UTFPR), Santa Helena Campus ·
 fcoliveira@utfpr.edu.br
 
-Proyectos relacionados: [climas_brasil](https://github.com/fcoliveira-utfpr/climas_brasil) ·
+Related projects: [climas_brasil](https://github.com/fcoliveira-utfpr/climas_brasil) ·
 [agrometeorologiapy](https://github.com/fcoliveira-utfpr/agrometeorologiapy) ·
 [agrometeorologia](https://github.com/fcoliveira-utfpr/agrometeorologia)
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
-<p align="center"><b>🇵🇾 🤝 🇧🇷 UTFPR Campus Santa Helena</b></p>
+<p align="center"><b>🇵🇾 🤝 🇧🇷 UTFPR Santa Helena Campus</b></p>
