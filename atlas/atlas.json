@@ -148,9 +148,9 @@
     {
      "arquivo": "fig_holdridge.png",
      "legenda": {
-      "es": "Zonas de vida de Holdridge (ETP de Holdridge = 58,93 × biotemperatura). Predomina Bosque húmedo subtropical (54.4% del área).",
-      "pt": "Zonas de vida de Holdridge (ETP de Holdridge = 58,93 × biotemperatura). Predomina Floresta úmida subtropical (54.4% da área).",
-      "en": "Holdridge life zones (Holdridge PET = 58.93 × biotemperature). Subtropical moist forest prevails (54.4% of the area)."
+      "es": "Zonas de vida de Holdridge (ETP de Holdridge = 58,93 × biotemperatura). Predomina Bosque húmedo subtropical (60.7% del área).",
+      "pt": "Zonas de vida de Holdridge (ETP de Holdridge = 58,93 × biotemperatura). Predomina Floresta úmida subtropical (60.7% da área).",
+      "en": "Holdridge life zones (Holdridge PET = 58.93 × biotemperature). Subtropical moist forest prevails (60.7% of the area)."
      },
      "largo": true
     },
@@ -221,9 +221,9 @@
     {
      "arquivo": "fig_estabilidad_zona.png",
      "legenda": {
-      "es": "Estabilidad interanual de la clase, Holdridge (1991–2020): porcentaje de años clasificados en la misma clase que la normal 1991–2020 (media 76%). Bosque seco subtropical de Holdridge × ecorregión Chaco Seco (RESOLVE 2017): correspondencia de 92.6% del área; 93.8% del Chaco Seco es bosque seco.",
-      "pt": "Estabilidade interanual da classe, Holdridge (1991–2020): porcentagem de anos classificados na mesma classe da normal 1991–2020 (média 76%). Floresta seca subtropical de Holdridge × ecorregião Chaco Seco (RESOLVE 2017): correspondência de 92.6% da área; 93.8% do Chaco Seco é floresta seca.",
-      "en": "Interannual class stability, Holdridge (1991–2020): percentage of years classified in the same class as the 1991–2020 normal (mean 76%). Holdridge subtropical dry forest × Dry Chaco ecoregion (RESOLVE 2017): 92.6% area correspondence; 93.8% of the Dry Chaco is dry forest."
+      "es": "Estabilidad interanual de la clase, Holdridge (1991–2020): porcentaje de años clasificados en la misma clase que la normal 1991–2020 (media 82%). Bosque seco subtropical de Holdridge × ecorregión Chaco Seco (RESOLVE 2017): correspondencia de 92.3% del área; 86.2% del Chaco Seco es bosque seco.",
+      "pt": "Estabilidade interanual da classe, Holdridge (1991–2020): porcentagem de anos classificados na mesma classe da normal 1991–2020 (média 82%). Floresta seca subtropical de Holdridge × ecorregião Chaco Seco (RESOLVE 2017): correspondência de 92.3% da área; 86.2% do Chaco Seco é floresta seca.",
+      "en": "Interannual class stability, Holdridge (1991–2020): percentage of years classified in the same class as the 1991–2020 normal (mean 82%). Holdridge subtropical dry forest × Dry Chaco ecoregion (RESOLVE 2017): 92.3% area correspondence; 86.2% of the Dry Chaco is dry forest."
      },
      "largo": false
     },

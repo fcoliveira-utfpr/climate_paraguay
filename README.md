@@ -11,7 +11,7 @@
 <a href="https://fcoliveira-utfpr.github.io/climate_paraguay/mapa.html?sistema=koppen"><img src="https://img.shields.io/badge/%F0%9F%97%BA%EF%B8%8F%20MAPS-0038A8?style=for-the-badge" alt="Maps"></a>
 
 ![Visits](https://komarev.com/ghpvc/?username=fcoliveira-utfpr&repo=climate_paraguay&label=Visits&color=D52B1E&style=flat)
-[![agrometeorologiapy](https://img.shields.io/badge/agrometeorologiapy-%E2%89%A5%200.3.0-0038A8.svg)](https://github.com/fcoliveira-utfpr/agrometeorologiapy)
+[![agrometeorologiapy](https://img.shields.io/badge/agrometeorologiapy-%E2%89%A5%201.6.0-0038A8.svg)](https://github.com/fcoliveira-utfpr/agrometeorologiapy)
 [![Data: CHELSA V2.1](https://img.shields.io/badge/data-CHELSA%20V2.1-D52B1E.svg)](https://chelsa-climate.org/)
 [![Period](https://img.shields.io/badge/normal-1991%E2%80%932020-0038A8.svg)](#-methodology)
 [![Languages](https://img.shields.io/badge/languages-ES%20%C2%B7%20PT%20%C2%B7%20EN-D52B1E.svg)](#-languages)
@@ -79,7 +79,7 @@ Percentage of the country's area:
 |---|---|
 | 🌧️ **Köppen-Geiger** | Aw 42.7% · Cfa 33.3% · BSh 12.2% · Am 8.3% · Cwa 2.2% · Af 1.3% |
 | 💧 **Thornthwaite** (moisture, AWC = 100 mm) | D 40.9% · C1 33.1% · C2 20.0% · B1 5.7% · B2 0.4% |
-| 🌳 **Holdridge** (Holdridge PET) | Subtropical moist forest 54.4% · Subtropical dry forest 45.6% |
+| 🌳 **Holdridge** (Holdridge PET) | Subtropical moist forest 60.7% · Subtropical dry forest 39.3% |
 
 The pattern follows the west–east rainfall gradient (≈ 700 mm/year in the central Chaco and ≈ 1,800 mm/year in the
 east): semiarid climate (BSh, D) and dry forest in the western Chaco; Aw/Cfa boundary near 24.5°S, where the
@@ -189,8 +189,8 @@ Column names are in Portuguese, the same as in the
      Kottek et al. (2006);
    - **Thornthwaite** — `classificacao_thornthwaite_grade`: Thornthwaite (1948), Thornthwaite and Mather (1955)
      water balance, AWC = 100 mm, CHELSA Penman-Monteith PET, tables from Aparecido et al. (2016);
-   - **Holdridge** — `classificacao_holdridge_grade`: 38 zones from Jungkunst et al. (2021), Holdridge PET =
-     58.93 × biotemperature.
+   - **Holdridge** — `classificacao_holdridge_grade`: 38 zones of the hexagon chart of Holdridge (1967) and Lugo et al. (1999), with the
+     critical temperature line (16.97 °C); Holdridge PET = 58.93 × biotemperature.
 4. **Maps.** 3×3 mode filter to remove isolated pixels and clipping by the country boundary. Areas and
    district statistics use the **unfiltered** classification.
 5. **Districts.** Majority class by area (pixels weighted by cos(latitude)) and means of the variables.
@@ -238,7 +238,7 @@ print(koppen["koppen"].value_counts())
 
 **Agrometeorological computation**
 
-- [**agrometeorologiapy**](https://github.com/fcoliveira-utfpr/agrometeorologiapy) (≥ 0.3.0) — climatological water
+- [**agrometeorologiapy**](https://github.com/fcoliveira-utfpr/agrometeorologiapy) (≥ 1.6.0) — climatological water
   balance and gridded Köppen-Geiger, Thornthwaite and Holdridge classifications.
 
 **Data processing (Python)**
@@ -273,8 +273,8 @@ print(koppen["koppen"].value_counts())
 - Alvares, C. A. et al. (2013). Köppen's climate classification map for Brazil. *Meteorologische Zeitschrift*, 22(6), 711–728.
 - Aparecido, L. E. O. et al. (2016). Köppen, Thornthwaite and Camargo climate classifications for climatic zoning in the State of Paraná, Brazil. *Ciência e Agrotecnologia*, 40(4), 405–417.
 - Holdridge, L. R. (1967). *Life zone ecology*. Tropical Science Center, San José, Costa Rica.
-- Jungkunst, H. F. et al. (2021). Global soil organic carbon–climate interactions: why scales matter. *Journal of Plant Nutrition and Soil Science*, 184, 5–11.
 - Kottek, M. et al. (2006). World map of the Köppen-Geiger climate classification updated. *Meteorologische Zeitschrift*, 15(3), 259–263.
+- Lugo, A. E. et al. (1999). The Holdridge life zones of the conterminous United States in relation to ecosystem mapping. *Journal of Biogeography*, 26(5), 1025–1038.
 - Thornthwaite, C. W. (1948). An approach toward a rational classification of climate. *Geographical Review*, 38(1), 55–94.
 - Thornthwaite, C. W.; Mather, J. R. (1955). *The water balance*. Publications in Climatology, 8(1). Drexel Institute of Technology.
 

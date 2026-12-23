@@ -130,20 +130,28 @@
   }
  },
  "holdridge": {
-  "28": {
-   "cor": "#9ecae1",
+  "27": {
+   "cor": "#fdae6b",
    "nome": {
     "es": "Bosque seco subtropical",
     "pt": "Floresta seca subtropical",
     "en": "Subtropical dry forest"
    }
   },
-  "29": {
-   "cor": "#6baed6",
+  "28": {
+   "cor": "#9ecae1",
    "nome": {
     "es": "Bosque húmedo subtropical",
     "pt": "Floresta úmida subtropical",
     "en": "Subtropical moist forest"
+   }
+  },
+  "29": {
+   "cor": "#6baed6",
+   "nome": {
+    "es": "Bosque muy húmedo subtropical",
+    "pt": "Floresta muito úmida subtropical",
+    "en": "Subtropical wet forest"
    }
   }
  },
@@ -401,305 +409,305 @@
   "1": {
    "cor": "#4d4d4d",
    "nome": {
-    "es": "Hielo polar",
-    "pt": "Gelo polar",
-    "en": "Polar ice"
-   }
-  },
-  "2": {
-   "cor": "#6b6b6b",
-   "nome": {
     "es": "Desierto polar",
     "pt": "Deserto polar",
     "en": "Polar desert"
    }
   },
-  "3": {
-   "cor": "#8a8a8a",
+  "2": {
+   "cor": "#6b6b6b",
    "nome": {
     "es": "Tundra seca subpolar",
     "pt": "Tundra seca subpolar",
     "en": "Subpolar dry tundra"
    }
   },
-  "4": {
-   "cor": "#a8a8a8",
+  "3": {
+   "cor": "#8a8a8a",
    "nome": {
     "es": "Tundra húmeda subpolar",
     "pt": "Tundra úmida subpolar",
     "en": "Subpolar moist tundra"
    }
   },
-  "5": {
-   "cor": "#bdbdbd",
+  "4": {
+   "cor": "#a8a8a8",
    "nome": {
     "es": "Tundra muy húmeda subpolar",
     "pt": "Tundra muito úmida subpolar",
     "en": "Subpolar wet tundra"
    }
   },
-  "6": {
-   "cor": "#c7e9c0",
+  "5": {
+   "cor": "#bdbdbd",
    "nome": {
     "es": "Tundra pluvial subpolar",
     "pt": "Tundra pluvial subpolar",
     "en": "Subpolar rain tundra"
    }
   },
-  "7": {
-   "cor": "#a1d99b",
+  "6": {
+   "cor": "#c7e9c0",
    "nome": {
     "es": "Desierto boreal",
     "pt": "Deserto boreal",
     "en": "Boreal desert"
    }
   },
-  "8": {
-   "cor": "#74c476",
+  "7": {
+   "cor": "#a1d99b",
    "nome": {
     "es": "Matorral seco boreal",
     "pt": "Arbustal seco boreal",
-    "en": "Boreal dry bush"
+    "en": "Boreal dry scrub"
    }
   },
-  "9": {
-   "cor": "#fdd0a2",
+  "8": {
+   "cor": "#74c476",
    "nome": {
     "es": "Bosque húmedo boreal",
     "pt": "Floresta úmida boreal",
     "en": "Boreal moist forest"
    }
   },
-  "10": {
-   "cor": "#fdae6b",
+  "9": {
+   "cor": "#fdd0a2",
    "nome": {
     "es": "Bosque muy húmedo boreal",
     "pt": "Floresta muito úmida boreal",
     "en": "Boreal wet forest"
    }
   },
-  "11": {
-   "cor": "#31a354",
+  "10": {
+   "cor": "#fdae6b",
    "nome": {
     "es": "Bosque pluvial boreal",
     "pt": "Floresta pluvial boreal",
     "en": "Boreal rain forest"
    }
   },
-  "12": {
-   "cor": "#238b45",
+  "11": {
+   "cor": "#31a354",
    "nome": {
     "es": "Desierto templado frío",
     "pt": "Deserto temperado frio",
     "en": "Cool temperate desert"
    }
   },
-  "13": {
-   "cor": "#006d2c",
+  "12": {
+   "cor": "#238b45",
    "nome": {
     "es": "Matorral desértico templado frío",
     "pt": "Arbustal desértico temperado frio",
-    "en": "Cool temperate desert bush"
+    "en": "Cool temperate desert scrub"
    }
   },
-  "14": {
-   "cor": "#fdd49e",
+  "13": {
+   "cor": "#006d2c",
    "nome": {
     "es": "Estepa templada fría",
     "pt": "Estepe temperada fria",
     "en": "Cool temperate steppe"
    }
   },
-  "15": {
-   "cor": "#fdbb84",
+  "14": {
+   "cor": "#fdd49e",
    "nome": {
     "es": "Bosque húmedo templado frío",
     "pt": "Floresta úmida temperada fria",
     "en": "Cool temperate moist forest"
    }
   },
-  "16": {
-   "cor": "#9ecae1",
+  "15": {
+   "cor": "#fdbb84",
    "nome": {
     "es": "Bosque muy húmedo templado frío",
     "pt": "Floresta muito úmida temperada fria",
     "en": "Cool temperate wet forest"
    }
   },
-  "17": {
-   "cor": "#6baed6",
+  "16": {
+   "cor": "#9ecae1",
    "nome": {
     "es": "Bosque pluvial templado frío",
     "pt": "Floresta pluvial temperada fria",
     "en": "Cool temperate rain forest"
    }
   },
-  "18": {
-   "cor": "#3182bd",
+  "17": {
+   "cor": "#6baed6",
    "nome": {
     "es": "Desierto templado cálido",
     "pt": "Deserto temperado quente",
     "en": "Warm temperate desert"
    }
   },
-  "19": {
-   "cor": "#fee8c8",
+  "18": {
+   "cor": "#3182bd",
    "nome": {
     "es": "Matorral desértico templado cálido",
     "pt": "Arbustal desértico temperado quente",
-    "en": "Warm temperate desert bush"
+    "en": "Warm temperate desert scrub"
    }
   },
-  "20": {
-   "cor": "#fdbb84",
+  "19": {
+   "cor": "#fee8c8",
    "nome": {
     "es": "Estepa espinosa templada cálida",
     "pt": "Estepe espinhosa temperada quente",
     "en": "Warm temperate thorn steppe"
    }
   },
-  "21": {
-   "cor": "#fdd0a2",
+  "20": {
+   "cor": "#fdbb84",
    "nome": {
     "es": "Bosque seco templado cálido",
     "pt": "Floresta seca temperada quente",
     "en": "Warm temperate dry forest"
    }
   },
-  "22": {
-   "cor": "#9ecae1",
+  "21": {
+   "cor": "#fdd0a2",
    "nome": {
     "es": "Bosque húmedo templado cálido",
     "pt": "Floresta úmida temperada quente",
     "en": "Warm temperate moist forest"
    }
   },
-  "23": {
-   "cor": "#6baed6",
+  "22": {
+   "cor": "#9ecae1",
    "nome": {
     "es": "Bosque muy húmedo templado cálido",
     "pt": "Floresta muito úmida temperada quente",
     "en": "Warm temperate wet forest"
    }
   },
-  "24": {
-   "cor": "#3182bd",
+  "23": {
+   "cor": "#6baed6",
    "nome": {
     "es": "Bosque pluvial templado cálido",
     "pt": "Floresta pluvial temperada quente",
     "en": "Warm temperate rain forest"
    }
   },
-  "25": {
-   "cor": "#fef0d9",
+  "24": {
+   "cor": "#3182bd",
    "nome": {
     "es": "Desierto subtropical",
     "pt": "Deserto subtropical",
     "en": "Subtropical desert"
    }
   },
-  "26": {
-   "cor": "#fdcc8a",
+  "25": {
+   "cor": "#fef0d9",
    "nome": {
     "es": "Matorral desértico subtropical",
     "pt": "Arbustal desértico subtropical",
-    "en": "Subtropical desert bush"
+    "en": "Subtropical desert scrub"
+   }
+  },
+  "26": {
+   "cor": "#fdcc8a",
+   "nome": {
+    "es": "Monte espinoso subtropical",
+    "pt": "Bosque espinhoso subtropical",
+    "en": "Subtropical thorn woodland"
    }
   },
   "27": {
    "cor": "#fdae6b",
-   "nome": {
-    "es": "Estepa espinosa subtropical",
-    "pt": "Estepe espinhosa subtropical",
-    "en": "Subtropical thorn steppe"
-   }
-  },
-  "28": {
-   "cor": "#9ecae1",
    "nome": {
     "es": "Bosque seco subtropical",
     "pt": "Floresta seca subtropical",
     "en": "Subtropical dry forest"
    }
   },
-  "29": {
-   "cor": "#6baed6",
+  "28": {
+   "cor": "#9ecae1",
    "nome": {
     "es": "Bosque húmedo subtropical",
     "pt": "Floresta úmida subtropical",
     "en": "Subtropical moist forest"
    }
   },
-  "30": {
-   "cor": "#3182bd",
+  "29": {
+   "cor": "#6baed6",
    "nome": {
     "es": "Bosque muy húmedo subtropical",
     "pt": "Floresta muito úmida subtropical",
     "en": "Subtropical wet forest"
    }
   },
-  "31": {
-   "cor": "#fef0d9",
+  "30": {
+   "cor": "#3182bd",
    "nome": {
     "es": "Bosque pluvial subtropical",
     "pt": "Floresta pluvial subtropical",
     "en": "Subtropical rain forest"
    }
   },
-  "32": {
-   "cor": "#fdd49e",
+  "31": {
+   "cor": "#fef0d9",
    "nome": {
     "es": "Desierto tropical",
     "pt": "Deserto tropical",
     "en": "Tropical desert"
    }
   },
-  "33": {
-   "cor": "#fdbb84",
+  "32": {
+   "cor": "#fdd49e",
    "nome": {
     "es": "Matorral desértico tropical",
     "pt": "Arbustal desértico tropical",
-    "en": "Tropical desert bush"
+    "en": "Tropical desert scrub"
+   }
+  },
+  "33": {
+   "cor": "#fdbb84",
+   "nome": {
+    "es": "Monte espinoso tropical",
+    "pt": "Bosque espinhoso tropical",
+    "en": "Tropical thorn woodland"
    }
   },
   "34": {
    "cor": "#fdae6b",
-   "nome": {
-    "es": "Estepa espinosa tropical",
-    "pt": "Estepe espinhosa tropical",
-    "en": "Tropical thorn steppe"
-   }
-  },
-  "35": {
-   "cor": "#fd8d3c",
    "nome": {
     "es": "Bosque muy seco tropical",
     "pt": "Floresta muito seca tropical",
     "en": "Tropical very dry forest"
    }
   },
-  "36": {
-   "cor": "#e6550d",
+  "35": {
+   "cor": "#fd8d3c",
    "nome": {
     "es": "Bosque seco tropical",
     "pt": "Floresta seca tropical",
     "en": "Tropical dry forest"
    }
   },
-  "37": {
-   "cor": "#a63603",
+  "36": {
+   "cor": "#e6550d",
    "nome": {
     "es": "Bosque húmedo tropical",
     "pt": "Floresta úmida tropical",
     "en": "Tropical moist forest"
    }
   },
-  "38": {
-   "cor": "#7f2704",
+  "37": {
+   "cor": "#a63603",
    "nome": {
     "es": "Bosque muy húmedo tropical",
     "pt": "Floresta muito úmida tropical",
     "en": "Tropical wet forest"
+   }
+  },
+  "38": {
+   "cor": "#7f2704",
+   "nome": {
+    "es": "Bosque pluvial tropical",
+    "pt": "Floresta pluvial tropical",
+    "en": "Tropical rain forest"
    }
   }
  },
